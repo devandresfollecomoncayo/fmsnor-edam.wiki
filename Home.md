@@ -12,7 +12,7 @@
 
 |Fecha|Hito|Entregable(s)|Estado|
 |---|---|---|---|
-|Septiembre 2026|**H-1. Inicio:** suscripción del contrato, kick-off y planeación.|[Acta de constitución suscrita por contratante y contratista](https://drive.google.com/file/d/1l7zPRHM2zNSl_qTS8XXGUkENBLJjYNn9/view?usp=sharing)|Completo|
+|Septiembre 2026|**H-1. Inicio:** suscripción del contrato, kick-off y planeación.|[Acta de constitución suscrita por contratante y contratista](https://drive.google.com/file/d/1l7zPRHM2zNSl_qTS8XXGUkENBLJjYNn9/view?usp=sharing)|✅|
 |||Plan de proyecto|Pendiente|
 |||Arquitectura de software inicial|Pendiente|
 |||Backlog priorizado|Pendiente|
@@ -34,8 +34,13 @@
 |||Manuales de usuario y guías de administración|Pendiente|
 |||Capacitaciones grabadas|Pendiente|
 |||Operación efectiva con los usuarios definidos por La Comunidad|Pendiente|
+||**H-7. Cierre de la Fase I:** verificación y aceptación de entregables.|Informe de resultados del piloto|Pendiente|
+|||Acta de aceptación de la Fase I|Pendiente|
+|||Transferencia de los derechos patrimoniales conforme al pago total del valor de la fase|Pendiente|
 
 ## Contexto del proyecto
+
+Content-here
 
 ## Mini-juegos (simuladores)
 

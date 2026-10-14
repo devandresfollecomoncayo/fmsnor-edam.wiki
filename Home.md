@@ -10,6 +10,8 @@
 
 ## Entregables
 
+**Progreso:** 12/25 = 48%
+
 |Fecha|Hito|Entregable(s)|Estado|
 |---|---|---|---|
 |Septiembre 2026|**H-1. Inicio:** suscripción del contrato, kick-off y planeación.|[Acta de constitución suscrita por contratante y contratista](https://drive.google.com/file/d/1l7zPRHM2zNSl_qTS8XXGUkENBLJjYNn9/view?usp=sharing)|✅|

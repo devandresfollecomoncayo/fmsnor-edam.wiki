@@ -12,6 +12,10 @@
 |Mario Goyes Erazo|FMSNOR – Jefe de Sistemas|soporte@fmsnor.org|
 |Andrés Folleco Moncayo|Quantumsoft – Project Manager|contacto@quantumsoft.co|
 
+## Mini-juegos (simuladores)
+
+### 1. Centro de empaquetamiento
+
 ## Links de interés
 
 * Manual de marca PIXEL: ...

@@ -48,7 +48,7 @@ Content-here
 
 |Id|Nombre|Enlace documento|Enlace desarrollo|Notas|
 |---|---|---|---|---|
-|1|Centro de empaquetamiento|[Abrir documento](https://drive.google.com/file/d/1qtU16Aw3KE_OFNuMSkOK92s6vBgmIeiJ/view?usp=sharing)|...|...|
+|1|Centro de empaquetamiento|[Abrir documento](https://drive.google.com/file/d/1qtU16Aw3KE_OFNuMSkOK92s6vBgmIeiJ/view?usp=sharing)|https://pixel.fmsnor.org/mini-juegos/centro-empaquetamiento||
 
 ## Links de interés
 

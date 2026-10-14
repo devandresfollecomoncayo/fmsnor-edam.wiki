@@ -46,7 +46,9 @@ Content-here
 
 ## Mini-juegos (simuladores)
 
-### 1. Centro de empaquetamiento
+|Id|Nombre|Enlace documento|Enlace desarrollo|Notas|
+|---|---|---|---|---|
+|1|Centro de empaquetamiento|[Abrir documento](https://drive.google.com/file/d/1qtU16Aw3KE_OFNuMSkOK92s6vBgmIeiJ/view?usp=sharing)|...|...|
 
 ## Links de interés
 

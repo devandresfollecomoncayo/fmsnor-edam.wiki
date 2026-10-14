@@ -1,8 +1,20 @@
 # Proyecto: FMSNOR – EDAM
 
-## Progreso general
+## Entregables
 
-33 %
+|Fecha|Hito|Entregable(s)|Estado|
+|---|---|---|---|
+|Septiembre 2026|H-1. Inicio: suscripción del contrato, kick-off y planeación.|[Acta de constitución suscrita por contratante y contratista](https://drive.google.com/file/d/1l7zPRHM2zNSl_qTS8XXGUkENBLJjYNn9/view?usp=sharing)|Completo|
+|||Plan de proyecto|Pendiente|
+|||Arquitectura de software inicial|Pendiente|
+|||Backlog priorizado|Pendiente|
+|||Entrega de insumos pedagógicos|Pendiente|
+|||Póliza de cumplimiento constituida|Pendiente|
+|Octubre 2026|...|...|...|
+|Noviembre 2026|...|...|...|
+|Diciembre 2026|...|...|...|
+|Enero 2027|...|...|...|
+|Febrero 2027|...|...|...|
 
 ## Stakeholders
 

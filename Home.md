@@ -14,12 +14,12 @@
 
 |Fecha|Hito|Entregable(s)|Estado|
 |---|---|---|---|
-|Septiembre 2026|**H-1. Inicio:** suscripción del contrato, kick-off y planeación.|[Acta de constitución suscrita por contratante y contratista](https://drive.google.com/file/d/1l7zPRHM2zNSl_qTS8XXGUkENBLJjYNn9/view?usp=sharing)|✅|
-|||Plan de proyecto|✅|
-|||Arquitectura de software inicial|✅|
-|||Backlog priorizado|✅|
-|||[Entrega de insumos pedagógicos](https://drive.google.com/drive/folders/18ZlqoUph2YR2tw9Xd1YZCxd84W3uAlBg?usp=sharing)|✅|
-|||Póliza de cumplimiento constituida: [Archivo 1](https://drive.google.com/file/d/1vDoiKidgtjKZXm08B78wQpH4pzTEWhFL/view?usp=sharing), [Archivo 2](https://drive.google.com/file/d/1Bcw_v2590Z-pfbfWdWBuJwe1isFO99tX/view?usp=sharing), [Archivo 3](https://drive.google.com/file/d/1C1o7_VJ5N20GoqhXsQ1xg3KuO820efGX/view?usp=sharing)|✅|
+|Septiembre 2026|**H-1. Inicio:** suscripción del contrato, kick-off y planeación.|[Acta de constitución suscrita por contratante y contratista](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#acta-de-constituci%C3%B3n-suscrita-por-contratante-y-contratista)|✅|
+|||[Plan de proyecto](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#plan-de-proyecto)|✅|
+|||[Arquitectura de software inicial](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#arquitectura-de-software-inicial)|✅|
+|||[Backlog priorizado](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#backlog-priorizado)|✅|
+|||[Entrega de insumos pedagógicos](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#entrega-de-insumos-pedag%C3%B3gicos)|✅|
+|||[Póliza de cumplimiento constituida](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#p%C3%B3liza-de-cumplimiento-constituida)|✅|
 |Octubre 2026|**H-2. Estructura base:** arquitectura cloud, seguridad, autenticación y esqueletos del videojuego y de la plataforma docente.|Ambiente cloud aprovisionado|✅|
 |||Autenticación integrada con el directorio institucional|✅|
 |||Mapa de aventuras|✅|

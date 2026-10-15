@@ -10,7 +10,7 @@
 
 ## Entregables
 
-**Progreso:** 12/25 = 48%
+**Completado:** 12/25 = 48%
 
 |Fecha|Hito|Entregable(s)|Estado|
 |---|---|---|---|
@@ -52,6 +52,6 @@ Content-here
 
 ## Links de interés
 
-* Manual de marca PIXEL: [Ver documento](https://drive.google.com/file/d/1UTInHsJAU3wGzAEJ5G9fdpgZ0z0gkNOA/view?usp=sharing)
+* Manual de marca PIXEL: [Abrir documento](https://drive.google.com/file/d/1UTInHsJAU3wGzAEJ5G9fdpgZ0z0gkNOA/view?usp=sharing)
 * Plataforma estudiantes: https://pixel.fmsnor.org
 * Plataforma docentes: https://admin-pixel.fmsnor.org

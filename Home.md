@@ -52,6 +52,6 @@ Content-here
 
 ## Links de interés
 
-* Manual de marca PIXEL: ...
+* Manual de marca PIXEL: [Ver documento](https://drive.google.com/file/d/1UTInHsJAU3wGzAEJ5G9fdpgZ0z0gkNOA/view?usp=sharing)
 * Plataforma estudiantes: https://pixel.fmsnor.org
 * Plataforma docentes: https://admin-pixel.fmsnor.org

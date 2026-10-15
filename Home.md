@@ -18,7 +18,7 @@
 |||Plan de proyecto|✅|
 |||Arquitectura de software inicial|✅|
 |||Backlog priorizado|✅|
-|||Entrega de insumos pedagógicos|✅|
+|||[Entrega de insumos pedagógicos](https://drive.google.com/drive/folders/18ZlqoUph2YR2tw9Xd1YZCxd84W3uAlBg?usp=sharing)|✅|
 |||Póliza de cumplimiento constituida: [Archivo 1](https://drive.google.com/file/d/1vDoiKidgtjKZXm08B78wQpH4pzTEWhFL/view?usp=sharing), [Archivo 2](https://drive.google.com/file/d/1Bcw_v2590Z-pfbfWdWBuJwe1isFO99tX/view?usp=sharing), [Archivo 3](https://drive.google.com/file/d/1C1o7_VJ5N20GoqhXsQ1xg3KuO820efGX/view?usp=sharing)|✅|
 |Octubre 2026|**H-2. Estructura base:** arquitectura cloud, seguridad, autenticación y esqueletos del videojuego y de la plataforma docente.|Ambiente cloud aprovisionado|✅|
 |||Autenticación integrada con el directorio institucional|✅|

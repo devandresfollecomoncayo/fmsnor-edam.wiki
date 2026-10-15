@@ -44,9 +44,13 @@
 
 Content-here
 
-## Qué es EDAM y PIXEL, y cómo se conectan
+## Qué es EDAM, qué es PIXEL y cómo se conectan
 
-**EDAM (Ecosistema Digital de Aprendizaje Marista)** es el código interno  **PIXEL (Plataforma Interactiva de Experiencias Educativas y Lúdicas)** es la 
+**EDAM** (*Ecosistema Digital de Aprendizaje Marista*) es el nombre interno del proyecto. Se usa en los documentos contractuales y como referencia dentro del equipo de desarrollo.
+
+**PIXEL** (*Plataforma Interactiva de Experiencias Educativas y Lúdicas*) es la marca comercial con la que el producto llega a los usuarios.
+
+Ambos nombres se refieren **al mismo producto de software**. EDAM es su identidad interna, contractual y técnica; PIXEL es su identidad de cara al usuario.
 
 ## Mini-juegos (simuladores)
 

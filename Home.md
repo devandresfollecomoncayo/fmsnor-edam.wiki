@@ -44,6 +44,10 @@
 
 Content-here
 
+## Qué es EDAM y PIXEL, y cómo se conectan
+
+**EDAM (Ecosistema Digital de Aprendizaje Marista)** es el código interno  **PIXEL (Plataforma Interactiva de Experiencias Educativas y Lúdicas)** es la 
+
 ## Mini-juegos (simuladores)
 
 |Id|Nombre|Enlace documento|Enlace desarrollo|Notas|

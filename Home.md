@@ -20,11 +20,11 @@
 |||[Backlog priorizado](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#backlog-priorizado)|✅|
 |||[Entrega de insumos pedagógicos](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#entrega-de-insumos-pedag%C3%B3gicos)|✅|
 |||[Póliza de cumplimiento constituida](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%901.-Inicio:-suscripci%C3%B3n-del-contrato,-kick%E2%80%90off-y-planeaci%C3%B3n.#p%C3%B3liza-de-cumplimiento-constituida)|✅|
-|Octubre 2026|**H-2. Estructura base:** arquitectura cloud, seguridad, autenticación y esqueletos del videojuego y de la plataforma docente.|Ambiente cloud aprovisionado|✅|
-|||Autenticación integrada con el directorio institucional|✅|
-|||Mapa de aventuras|✅|
-|||Panel docente base (demostración funcional)|✅|
-|Noviembre 2026|**H-3. Mecánicas y contenidos:** motor del videojuego, mini-juegos base, banco de contenidos y primeros capítulos de grado sexto.|Mini-juegos operativos|En progreso|
+|Octubre 2026|**H-2. Estructura base:** arquitectura cloud, seguridad, autenticación y esqueletos del videojuego y de la plataforma docente.|[Ambiente cloud aprovisionado](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%902.-Estructura-base:-arquitectura-cloud,-seguridad,-autenticaci%C3%B3n-y-esqueletos-del-videojuego-y-de-la-plataforma-docente.#ambiente-cloud-aprovisionado)|✅|
+|||[Autenticación integrada con el directorio institucional](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%902.-Estructura-base:-arquitectura-cloud,-seguridad,-autenticaci%C3%B3n-y-esqueletos-del-videojuego-y-de-la-plataforma-docente.#autenticaci%C3%B3n-integrada-con-el-directorio-institucional)|✅|
+|||[Mapa de aventuras](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%902.-Estructura-base:-arquitectura-cloud,-seguridad,-autenticaci%C3%B3n-y-esqueletos-del-videojuego-y-de-la-plataforma-docente.#mapa-de-aventuras)|✅|
+|||[Panel docente base (demostración funcional)](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%902.-Estructura-base:-arquitectura-cloud,-seguridad,-autenticaci%C3%B3n-y-esqueletos-del-videojuego-y-de-la-plataforma-docente.#panel-docente-base-demostraci%C3%B3n-funcional)|✅|
+|Noviembre 2026|**H-3. Mecánicas y contenidos:** motor del videojuego, mini-juegos base, banco de contenidos y primeros capítulos de grado sexto.|Mini-juegos operativos||
 |||Banco de contenidos habilitado||
 |||Primeros niveles de grado sexto jugables (demostración funcional)||
 |Diciembre 2026|**H-4. IA y seguimiento:** integración del tutor de IA generativa, telemetría pedagógica y reportes del panel docente.|Tutor de IA acotado operativo con centro de control y bitácora|✅|

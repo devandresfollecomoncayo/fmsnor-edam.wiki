@@ -8,6 +8,22 @@
 |Mario Goyes Erazo|FMSNOR – Jefe de Sistemas|soporte@fmsnor.org|
 |Andrés Folleco Moncayo|Quantumsoft – Project Manager|contacto@quantumsoft.co|
 
+## Contexto del proyecto
+
+La Comunidad de Hermanos Maristas de la Enseñanza – Colombia posee un activo pedagógico de alto valor: un cuerpo de cartillas de matemáticas con una secuencia didáctica probada en el aula, que refleja su identidad formativa. Ese activo hoy solo existe en papel, y el papel impone límites que ninguna reimpresión resuelve: no adapta el ejercicio al estudiante, no retroalimenta en el momento del error, no deja rastro del desempeño y no permite al docente ver el avance de su grupo sino hasta el corte evaluativo.
+
+Este proyecto convierte ese activo en un Ecosistema Digital de Aprendizaje Marista –un videojuego educativo, una aplicación móvil de realidad aumentada y una plataforma web de seguimiento docente, articulados por un tutor de inteligencia artificial generativa y telemetría pedagógica en tiempo real; bajo dos premisas irrenunciables: no sustituir al docente, sino potenciar su labor; y no sustituir las cartillas, sino complementarlas.
+
+## Qué es EDAM, qué es PIXEL y cómo se conectan
+
+El proyecto maneja dos nombres, y la convivencia es intencional. No son dos productos ni dos fases distintas: son dos identidades de un único producto de software, cada una pensada para un público y un contexto diferentes.
+
+**EDAM (Ecosistema Digital de Aprendizaje Marista)** es el nombre interno del proyecto. Se usa en los documentos contractuales (contrato, acta de inicio, informes y actas de seguimiento) y como referencia dentro del equipo de desarrollo para la planeación, la hoja de ruta y la comunicación técnica. La palabra Marista reconoce el origen del proyecto y su vínculo con la Provincia Marista Norandina; como EDAM no se expone a los usuarios finales, puede conservarla sin limitar el alcance comercial del producto.
+
+**PIXEL (Plataforma Interactiva de Experiencias Educativas y Lúdicas)** es la marca comercial con la que el producto llega a estudiantes, docentes y directivos. Su elección responde a criterios acordados con la Comunidad: es un nombre global, no atado a las matemáticas, que permite crecer hacia otras áreas de conocimiento; no incluye la palabra Marista, lo que deja abierta su oferta futura a otras comunidades y colegios; y es corto y cercano al mundo de los videojuegos, lo que facilita que los estudiantes se apropien de él.
+
+Ambos nombres se refieren al mismo producto de software: el mismo código, los mismos mundos, personajes y mecánicas. **EDAM** es su identidad interna, contractual y técnica; PIXEL es su identidad de cara al usuario. La regla práctica es sencilla: cuando se habla del proyecto, se dice EDAM; cuando se habla con el usuario, se dice PIXEL. Esta separación además protege la continuidad del proyecto, ya que si la marca comercial cambia en el futuro, los documentos contractuales y técnicos referidos a EDAM conservan su vigencia.
+
 ## Entregables
 
 **Completado:** 12/25 = 48%
@@ -39,18 +55,6 @@
 ||**H-7. Cierre de la Fase I:** verificación y aceptación de entregables.|Informe de resultados del piloto||
 |||Acta de aceptación de la Fase I||
 |||Transferencia de los derechos patrimoniales conforme al pago total del valor de la fase||
-
-## Contexto del proyecto
-
-Content-here
-
-## Qué es EDAM, qué es PIXEL y cómo se conectan
-
-**EDAM** (*Ecosistema Digital de Aprendizaje Marista*) es el nombre interno del proyecto. Se usa en los documentos contractuales y como referencia dentro del equipo de desarrollo.
-
-**PIXEL** (*Plataforma Interactiva de Experiencias Educativas y Lúdicas*) es la marca comercial con la que el producto llega a los usuarios.
-
-Ambos nombres se refieren **al mismo producto de software**. EDAM es su identidad interna, contractual y técnica; PIXEL es su identidad de cara al usuario.
 
 ## Mini-juegos (simuladores)
 

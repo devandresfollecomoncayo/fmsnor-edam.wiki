@@ -56,10 +56,10 @@ Ambos nombres se refieren al mismo producto de software: el mismo código, los m
 |||Acta de aceptación de la Fase I||
 |||Transferencia de los derechos patrimoniales conforme al pago total del valor de la fase||
 
-## Mini-juegos (simuladores)
+## Mini-juegos
 
-|Id|Nombre|Enlace documento|Enlace desarrollo|Estado|
-|---|---|---|---|---|
+|Id|Nombre|Enlace documento|Estado|
+|---|---|---|---|
 |1|Centro de empaquetamiento|[Abrir documento](https://docs.google.com/document/d/1_nXkgpqeqBHkvlqMW1pu-vk286Xww-Y_/edit?usp=sharing&ouid=103571964187268292486&rtpof=true&sd=true)|⏳|
 |2|Vector PI|[Abrir documento](https://docs.google.com/document/d/1gtbhZYWOuyAZDzHaZOAKmbueLnZBqa3h/edit?usp=sharing&ouid=103571964187268292486&rtpof=true&sd=true)||
 |3|Composición de la Sangre|[Abrir documento](https://docs.google.com/document/d/108TdBbXSLWeLVlvzrTsGEWuth23DtUEi/edit?usp=sharing&ouid=103571964187268292486&rtpof=true&sd=true)||

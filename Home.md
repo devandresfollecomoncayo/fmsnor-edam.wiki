@@ -58,9 +58,11 @@ Ambos nombres se refieren al mismo producto de software: el mismo código, los m
 
 ## Mini-juegos (simuladores)
 
-|Id|Nombre|Enlace documento|Enlace desarrollo|Notas|
+|Id|Nombre|Enlace documento|Enlace desarrollo|Estado|
 |---|---|---|---|---|
-|1|Centro de empaquetamiento|[Abrir documento](https://drive.google.com/file/d/1qtU16Aw3KE_OFNuMSkOK92s6vBgmIeiJ/view?usp=sharing)|https://pixel.fmsnor.org/mini-juegos/centro-empaquetamiento||
+|1|Centro de empaquetamiento|<a href="https://drive.google.com/file/d/1qtU16Aw3KE_OFNuMSkOK92s6vBgmIeiJ/view?usp=sharing" target="_blank" rel="noopener noreferrer">Abrir documento</a>|⏳|
+|2|Vector PI|<a href="..." target="_blank" rel="noopener noreferrer">Abrir documento</a>||
+|3|Composición de la Sangre|<a href="..." target="_blank" rel="noopener noreferrer">Abrir documento</a>||
 
 ## Reuniones
 

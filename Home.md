@@ -63,12 +63,13 @@ Ambos nombres se refieren al mismo producto de software: el mismo código, los m
 |1|Centro de empaquetamiento|[Abrir documento](https://drive.google.com/file/d/1qtU16Aw3KE_OFNuMSkOK92s6vBgmIeiJ/view?usp=sharing)|https://pixel.fmsnor.org/mini-juegos/centro-empaquetamiento||
 
 ## Reuniones
-|Fecha|Modalidad|Convoca|Objetivo|Video|Acta|
-|---|---|---|---|---|---|
-|2026-10-16 9:00 am.|Virtual|Quantumsoft|Presentar el avance del proyecto, validar los entregables de octubre y revisar los ajustes al minijuego de empaquetamiento|[Ver video](...)|[Ver acta](...)|
+
+[Ir a reuniones](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/Reuniones)
 
 ## Links de interés
 
-* Manual de marca PIXEL: [Abrir documento](https://drive.google.com/file/d/1UTInHsJAU3wGzAEJ5G9fdpgZ0z0gkNOA/view?usp=sharing)
-* Plataforma estudiantes: https://pixel.fmsnor.org
-* Plataforma docentes: https://admin-pixel.fmsnor.org
+|Detalle|Link|
+|---|---|
+|Manual de marca PIXEL|[Abrir documento](https://drive.google.com/file/d/1UTInHsJAU3wGzAEJ5G9fdpgZ0z0gkNOA/view?usp=sharing)|
+|Plataforma estudiantes|https://pixel.fmsnor.org|
+|Plataforma docentes|https://admin-pixel.fmsnor.org|

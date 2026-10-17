@@ -4,4 +4,4 @@
 |2026-09-18|Microsoft Teams|Quantumsoft|...|...|...|
 |2026-09-25|Microsoft Teams|Quantumsoft|...|...|...|
 |2026-10-09|Microsoft Teams|Quantumsoft|...|...|...|
-|2026-10-16|Microsoft Teams|Quantumsoft|Quantumsoft presentó cumplidos los cuatro entregables de octubre 2026 y un avance total del 48 % del proyecto. Queda por decidir con los directivos si la prueba piloto sale con cartilla o solo con videojuegos; esa decisión define el mapa de aventuras y la fecha del piloto.|[Ver video](...)|<a href="https://docs.google.com/document/d/1QkwjtJJ9S54EgWKf2b4gkZ2UcgEe4R5OziqD-agyWxQ/edit?usp=sharing" target="_blank">Ver acta</a>|
+|2026-10-16|Microsoft Teams|Quantumsoft|Quantumsoft presentó cumplidos los cuatro entregables de octubre 2026 y un avance total del 48 % del proyecto. Queda por decidir con los directivos si la prueba piloto sale con cartilla o solo con videojuegos; esa decisión define el mapa de aventuras y la fecha del piloto.|[Ver video](...)|[Ver acta](https://docs.google.com/document/d/1QkwjtJJ9S54EgWKf2b4gkZ2UcgEe4R5OziqD-agyWxQ/edit?usp=sharing)|

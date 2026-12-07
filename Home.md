@@ -40,12 +40,12 @@ Ambos nombres se refieren al mismo producto de software: el mismo código, los m
 |||[Autenticación integrada con el directorio institucional](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%902.-Estructura-base:-arquitectura-cloud,-seguridad,-autenticaci%C3%B3n-y-esqueletos-del-videojuego-y-de-la-plataforma-docente.#autenticaci%C3%B3n-integrada-con-el-directorio-institucional)|✅|
 |||[Mapa de aventuras](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%902.-Estructura-base:-arquitectura-cloud,-seguridad,-autenticaci%C3%B3n-y-esqueletos-del-videojuego-y-de-la-plataforma-docente.#mapa-de-aventuras)|✅|
 |||[Panel docente base (demostración funcional)](https://github.com/quantumsoft-ingenieria/fmsnor-edam/wiki/H%E2%80%902.-Estructura-base:-arquitectura-cloud,-seguridad,-autenticaci%C3%B3n-y-esqueletos-del-videojuego-y-de-la-plataforma-docente.#panel-docente-base-demostraci%C3%B3n-funcional)|✅|
-|Noviembre 2026|**H-3. Mecánicas y contenidos:** motor del videojuego, mini-juegos base, banco de contenidos y primeros capítulos de grado sexto.|Mini-juegos operativos||
-|||Banco de contenidos habilitado||
-|||Primeros niveles de grado sexto jugables (demostración funcional)||
+|Noviembre 2026|**H-3. Mecánicas y contenidos:** motor del videojuego, minijuegos base, banco de contenidos y primeros capítulos de grado sexto.|Minijuegos operativos (en progreso)|🕒|
+|||Banco de contenidos habilitado (Flipbook)|✅|
+|||Primeros niveles de grado sexto jugables (demostración funcional)|✅|
 |Diciembre 2026|**H-4. IA y seguimiento:** integración del tutor de IA generativa, telemetría pedagógica y reportes del panel docente.|Tutor de IA acotado operativo con centro de control y bitácora|✅|
 |||Telemetría en tiempo real|✅|
-|||Reportes exportables a PDF y Excel (demostración funcional)||
+|||Reportes exportables a PDF y Excel (demostración funcional)|✅|
 |Enero 2027|**H-5. RA y contenido completo:** desarrollo y publicación de la aplicación móvil de RA; contenido de grado sexto completo.|Aplicación de RA publicada en Google Play y App Store||
 |||100 % de los capítulos de grado sexto habilitados con aprobación pedagógica||
 |Febrero 2027|**H-6. Despliegue y operación piloto:** despliegue productivo, capacitación, documentación y operación del piloto.|Ecosistema en producción||
@@ -56,7 +56,7 @@ Ambos nombres se refieren al mismo producto de software: el mismo código, los m
 |||Acta de aceptación de la Fase I||
 |||Transferencia de los derechos patrimoniales conforme al pago total del valor de la fase||
 
-## Mini-juegos
+## Minijuegos
 
 |Id|Nombre|Enlace documento|Estado|
 |---|---|---|---|
